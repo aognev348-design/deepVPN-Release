@@ -1,0 +1,1 @@
+vless://e31f8135-a4d5-47dc-90c9-2cff97207952@158.160.239.234:443?flow=xtls-rprx-vision&encryption=none&type=tcp&security=reality&fp=chrome&sni=wl-3-3.legendary-vpn.com&pbk=m5iF8IAFKw52ODQqdBE4fycHj5bAm6zTmnG3P7Mn2G8&sid=d8d3d1d87555e842#🇫🇮 Finland [*CIDR] YA
